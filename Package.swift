@@ -75,7 +75,6 @@ let package = Package(
             name: "Amazon Secrets Manager",
             dependencies: [
                 .target(name: "Amazon SecretsManager Types"),
-                .product(name: "Byte", package: "byte"),
                 .product(name: "Coder Macros", package: "coder"),
                 .product(name: "HTTP", package: "http"),
                 .product(name: "HTTP Router", package: "http-router"),
