@@ -1,0 +1,59 @@
+import Coder_Macros
+public import JSON
+public import JSON_Macros
+
+extension Amazon.SecretsManager {
+    @Coded(keys: .snake, nulls: .omitted)
+    public struct CrossAccountPrimary: Hashable, Sendable, JSON.Coded {
+        @Named("PrimarySecretARN")
+        public var primarySecretARN: String?
+        @Named("ReplicationStatus")
+        public var replicationStatus: Amazon.SecretsManager.CrossAccountPrimary.ReplicationStatus?
+        @Named("StatusMessage")
+        public var statusMessage: String?
+
+        public init(primarySecretARN: String? = nil, replicationStatus: Amazon.SecretsManager.CrossAccountPrimary.ReplicationStatus? = nil, statusMessage: String? = nil) {
+            self.primarySecretARN = primarySecretARN
+            self.replicationStatus = replicationStatus
+            self.statusMessage = statusMessage
+        }
+    }
+}
+
+extension Amazon.SecretsManager.CrossAccountPrimary.ReplicationStatus {
+    public init(rawValue: String) {
+        self =
+            switch rawValue {
+            case "InSync": .inSync
+            case "Failed": .failed
+            case "InProgress": .inProgress
+            case "Pending": .pending
+            case "Detached": .detached
+            default: .other(rawValue)
+            }
+    }
+
+    public var rawValue: String { description }
+
+    public var description: String {
+        switch self {
+        case .inSync: "InSync"
+        case .failed: "Failed"
+        case .inProgress: "InProgress"
+        case .pending: "Pending"
+        case .detached: "Detached"
+        case .other(let value): value
+        }
+    }
+}
+
+extension Amazon.SecretsManager.CrossAccountPrimary {
+    public enum ReplicationStatus: Hashable, Sendable, JSON.Coded, RawRepresentable, CustomStringConvertible {
+        case inSync
+        case failed
+        case inProgress
+        case pending
+        case detached
+        case other(String)
+    }
+}
