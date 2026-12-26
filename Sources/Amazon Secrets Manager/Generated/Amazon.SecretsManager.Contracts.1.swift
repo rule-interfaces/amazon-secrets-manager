@@ -321,22 +321,22 @@ extension AmazonSecretsManagerContracts.API.Request {
         @Named("SecretId")
         public var secretId: String
         @Named("CrossAccountReplicaARN")
-        public var crossAccountReplicaARN: String
+        public var crossAccountReplicaArn: String
         @Named("ReplicaRestriction")
         public var replicaRestriction: AmazonSecretsManagerContracts.API.Request.AssociateCrossAccountReplica.ReplicaRestriction?
         @Named("ReplicationRoleARN")
-        public var replicationRoleARN: String?
+        public var replicationRoleArn: String?
 
         public init(
             secretId: String,
-            crossAccountReplicaARN: String,
+            crossAccountReplicaArn: String,
             replicaRestriction: AmazonSecretsManagerContracts.API.Request.AssociateCrossAccountReplica.ReplicaRestriction? = nil,
-            replicationRoleARN: String? = nil
+            replicationRoleArn: String? = nil
         ) {
             self.secretId = secretId
-            self.crossAccountReplicaARN = crossAccountReplicaARN
+            self.crossAccountReplicaArn = crossAccountReplicaArn
             self.replicaRestriction = replicaRestriction
-            self.replicationRoleARN = replicationRoleARN
+            self.replicationRoleArn = replicationRoleArn
         }
     }
 }
@@ -398,7 +398,7 @@ extension AmazonSecretsManagerContracts.API.Request {
         @Named("Type")
         public var type: String?
         @Named("CrossAccountPrimaryARN")
-        public var crossAccountPrimaryARN: String?
+        public var crossAccountPrimaryArn: String?
 
         public init(
             name: String,
@@ -411,7 +411,7 @@ extension AmazonSecretsManagerContracts.API.Request {
             addReplicaRegions: [Amazon.SecretsManager.ReplicaRegion]? = nil,
             forceOverwriteReplicaSecret: Bool? = nil,
             type: String? = nil,
-            crossAccountPrimaryARN: String? = nil
+            crossAccountPrimaryArn: String? = nil
         ) {
             self.name = name
             self.clientRequestToken = clientRequestToken
@@ -423,7 +423,7 @@ extension AmazonSecretsManagerContracts.API.Request {
             self.addReplicaRegions = addReplicaRegions
             self.forceOverwriteReplicaSecret = forceOverwriteReplicaSecret
             self.type = type
-            self.crossAccountPrimaryARN = crossAccountPrimaryARN
+            self.crossAccountPrimaryArn = crossAccountPrimaryArn
         }
     }
 }
@@ -479,11 +479,11 @@ extension AmazonSecretsManagerContracts.API.Request {
         @Named("SecretId")
         public var secretId: String
         @Named("CrossAccountReplicaARN")
-        public var crossAccountReplicaARN: String
+        public var crossAccountReplicaArn: String
 
-        public init(secretId: String, crossAccountReplicaARN: String) {
+        public init(secretId: String, crossAccountReplicaArn: String) {
             self.secretId = secretId
-            self.crossAccountReplicaARN = crossAccountReplicaARN
+            self.crossAccountReplicaArn = crossAccountReplicaArn
         }
     }
 }
@@ -744,7 +744,7 @@ extension AmazonSecretsManagerContracts.API.Request {
         @Named("ClientRequestToken")
         public var clientRequestToken: String?
         @Named("RotationLambdaARN")
-        public var rotationLambdaARN: String?
+        public var rotationLambdaArn: String?
         @Named("RotationRules")
         public var rotationRules: Amazon.SecretsManager.RotationRules?
         @Named("ExternalSecretRotationMetadata")
@@ -757,7 +757,7 @@ extension AmazonSecretsManagerContracts.API.Request {
         public init(
             secretId: String,
             clientRequestToken: String? = nil,
-            rotationLambdaARN: String? = nil,
+            rotationLambdaArn: String? = nil,
             rotationRules: Amazon.SecretsManager.RotationRules? = nil,
             externalSecretRotationMetadata: [Amazon.SecretsManager.ExternalSecretRotationMetadataItem]? = nil,
             externalSecretRotationRoleArn: String? = nil,
@@ -765,7 +765,7 @@ extension AmazonSecretsManagerContracts.API.Request {
         ) {
             self.secretId = secretId
             self.clientRequestToken = clientRequestToken
-            self.rotationLambdaARN = rotationLambdaARN
+            self.rotationLambdaArn = rotationLambdaArn
             self.rotationRules = rotationRules
             self.externalSecretRotationMetadata = externalSecretRotationMetadata
             self.externalSecretRotationRoleArn = externalSecretRotationRoleArn
@@ -934,7 +934,7 @@ extension AmazonSecretsManagerContracts.API.Request.CreateSecret: Swift.CustomRe
                 "addReplicaRegions": addReplicaRegions as Any,
                 "forceOverwriteReplicaSecret": forceOverwriteReplicaSecret as Any,
                 "type": type as Any,
-                "crossAccountPrimaryARN": crossAccountPrimaryARN as Any,
+                "crossAccountPrimaryArn": crossAccountPrimaryArn as Any,
             ],
             displayStyle: .struct
         )

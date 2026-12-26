@@ -8,11 +8,11 @@ extension Amazon.SecretsManager {
         @Named("ARN")
         public var arn: String?
         @Named("CrossAccountReplicaARN")
-        public var crossAccountReplicaARN: String?
+        public var crossAccountReplicaArn: String?
 
-        public init(arn: String? = nil, crossAccountReplicaARN: String? = nil) {
+        public init(arn: String? = nil, crossAccountReplicaArn: String? = nil) {
             self.arn = arn
-            self.crossAccountReplicaARN = crossAccountReplicaARN
+            self.crossAccountReplicaArn = crossAccountReplicaArn
         }
     }
 }

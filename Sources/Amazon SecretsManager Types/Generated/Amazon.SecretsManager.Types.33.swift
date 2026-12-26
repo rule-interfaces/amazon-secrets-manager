@@ -6,14 +6,14 @@ extension Amazon.SecretsManager {
     @Coded(keys: .snake, nulls: .omitted)
     public struct CrossAccountPrimary: Hashable, Sendable, JSON.Coded {
         @Named("PrimarySecretARN")
-        public var primarySecretARN: String?
+        public var primarySecretArn: String?
         @Named("ReplicationStatus")
         public var replicationStatus: Amazon.SecretsManager.CrossAccountPrimary.ReplicationStatus?
         @Named("StatusMessage")
         public var statusMessage: String?
 
-        public init(primarySecretARN: String? = nil, replicationStatus: Amazon.SecretsManager.CrossAccountPrimary.ReplicationStatus? = nil, statusMessage: String? = nil) {
-            self.primarySecretARN = primarySecretARN
+        public init(primarySecretArn: String? = nil, replicationStatus: Amazon.SecretsManager.CrossAccountPrimary.ReplicationStatus? = nil, statusMessage: String? = nil) {
+            self.primarySecretArn = primarySecretArn
             self.replicationStatus = replicationStatus
             self.statusMessage = statusMessage
         }

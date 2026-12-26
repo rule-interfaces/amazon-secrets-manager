@@ -18,7 +18,7 @@ extension Amazon.SecretsManager {
         @Named("RotationEnabled")
         public var rotationEnabled: Bool?
         @Named("RotationLambdaARN")
-        public var rotationLambdaARN: String?
+        public var rotationLambdaArn: String?
         @Named("RotationRules")
         public var rotationRules: Amazon.SecretsManager.RotationRules?
         @Named("ExternalSecretRotationMetadata")
@@ -59,7 +59,7 @@ extension Amazon.SecretsManager {
             description: String? = nil,
             kmsKeyId: String? = nil,
             rotationEnabled: Bool? = nil,
-            rotationLambdaARN: String? = nil,
+            rotationLambdaArn: String? = nil,
             rotationRules: Amazon.SecretsManager.RotationRules? = nil,
             externalSecretRotationMetadata: [Amazon.SecretsManager.ExternalSecretRotationMetadataItem]? = nil,
             externalSecretRotationRoleArn: String? = nil,
@@ -83,7 +83,7 @@ extension Amazon.SecretsManager {
             self.description = description
             self.kmsKeyId = kmsKeyId
             self.rotationEnabled = rotationEnabled
-            self.rotationLambdaARN = rotationLambdaARN
+            self.rotationLambdaArn = rotationLambdaArn
             self.rotationRules = rotationRules
             self.externalSecretRotationMetadata = externalSecretRotationMetadata
             self.externalSecretRotationRoleArn = externalSecretRotationRoleArn

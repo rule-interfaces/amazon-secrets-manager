@@ -8,13 +8,13 @@ extension Amazon.SecretsManager {
         @Named("ARN")
         public var arn: String?
         @Named("CrossAccountReplicaARN")
-        public var crossAccountReplicaARN: String?
+        public var crossAccountReplicaArn: String?
         @Named("ReplicationStatus")
         public var replicationStatus: Amazon.SecretsManager.AssociateCrossAccountReplicaResponse.ReplicationStatus?
 
-        public init(arn: String? = nil, crossAccountReplicaARN: String? = nil, replicationStatus: Amazon.SecretsManager.AssociateCrossAccountReplicaResponse.ReplicationStatus? = nil) {
+        public init(arn: String? = nil, crossAccountReplicaArn: String? = nil, replicationStatus: Amazon.SecretsManager.AssociateCrossAccountReplicaResponse.ReplicationStatus? = nil) {
             self.arn = arn
-            self.crossAccountReplicaARN = crossAccountReplicaARN
+            self.crossAccountReplicaArn = crossAccountReplicaArn
             self.replicationStatus = replicationStatus
         }
     }

@@ -1,7 +1,6 @@
 {
   "namespace": "Amazon.SecretsManager",
   "module": "Amazon Secrets Manager",
-  "properties": {"ARN": "arn"},
   "types": {
     "APIErrorType": "APIError",
     "CrossAccountPrimaryType": "CrossAccountPrimary",

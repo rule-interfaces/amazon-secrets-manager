@@ -6,22 +6,22 @@ extension Amazon.SecretsManager {
     @Coded(keys: .snake, nulls: .omitted)
     public struct CrossAccountReplicaEntry: Hashable, Sendable, JSON.Coded {
         @Named("ReplicaSecretARN")
-        public var replicaSecretARN: String?
+        public var replicaSecretArn: String?
         @Named("ReplicationRoleARN")
-        public var replicationRoleARN: String?
+        public var replicationRoleArn: String?
         @Named("ReplicationStatus")
         public var replicationStatus: Amazon.SecretsManager.CrossAccountReplicaEntry.ReplicationStatus?
         @Named("StatusMessage")
         public var statusMessage: String?
 
         public init(
-            replicaSecretARN: String? = nil,
-            replicationRoleARN: String? = nil,
+            replicaSecretArn: String? = nil,
+            replicationRoleArn: String? = nil,
             replicationStatus: Amazon.SecretsManager.CrossAccountReplicaEntry.ReplicationStatus? = nil,
             statusMessage: String? = nil
         ) {
-            self.replicaSecretARN = replicaSecretARN
-            self.replicationRoleARN = replicationRoleARN
+            self.replicaSecretArn = replicaSecretArn
+            self.replicationRoleArn = replicationRoleArn
             self.replicationStatus = replicationStatus
             self.statusMessage = statusMessage
         }

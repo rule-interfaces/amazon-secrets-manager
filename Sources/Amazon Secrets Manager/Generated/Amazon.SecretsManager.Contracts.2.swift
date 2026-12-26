@@ -12,16 +12,16 @@ extension Amazon.SecretsManager {
 extension Amazon.SecretsManager.Path {
     public func associateCrossAccountReplica(
         secretId: String,
-        crossAccountReplicaARN: String,
+        crossAccountReplicaArn: String,
         replicaRestriction: AmazonSecretsManagerContracts.API.Request.AssociateCrossAccountReplica.ReplicaRestriction? = nil,
-        replicationRoleARN: String? = nil
+        replicationRoleArn: String? = nil
     ) async throws(Amazon.SecretsManager.Failure) -> Amazon.SecretsManager.AssociateCrossAccountReplicaResponse {
         try await self.contract.associateCrossAccountReplica(
             AmazonSecretsManagerContracts.API.Request.AssociateCrossAccountReplica(
                 secretId: secretId,
-                crossAccountReplicaARN: crossAccountReplicaARN,
+                crossAccountReplicaArn: crossAccountReplicaArn,
                 replicaRestriction: replicaRestriction,
-                replicationRoleARN: replicationRoleARN
+                replicationRoleArn: replicationRoleArn
             )
         )
     }
@@ -52,7 +52,7 @@ extension Amazon.SecretsManager.Path {
         addReplicaRegions: [Amazon.SecretsManager.ReplicaRegion]? = nil,
         forceOverwriteReplicaSecret: Bool? = nil,
         type: String? = nil,
-        crossAccountPrimaryARN: String? = nil
+        crossAccountPrimaryArn: String? = nil
     ) async throws(Amazon.SecretsManager.Failure) -> Amazon.SecretsManager.CreateSecretResponse {
         try await self.contract.createSecret(
             AmazonSecretsManagerContracts.API.Request.CreateSecret(
@@ -66,7 +66,7 @@ extension Amazon.SecretsManager.Path {
                 addReplicaRegions: addReplicaRegions,
                 forceOverwriteReplicaSecret: forceOverwriteReplicaSecret,
                 type: type,
-                crossAccountPrimaryARN: crossAccountPrimaryARN
+                crossAccountPrimaryArn: crossAccountPrimaryArn
             )
         )
     }
@@ -91,10 +91,10 @@ extension Amazon.SecretsManager.Path {
 
     public func disassociateCrossAccountReplica(
         secretId: String,
-        crossAccountReplicaARN: String
+        crossAccountReplicaArn: String
     ) async throws(Amazon.SecretsManager.Failure) -> Amazon.SecretsManager.DisassociateCrossAccountReplicaResponse {
         try await self.contract.disassociateCrossAccountReplica(
-            AmazonSecretsManagerContracts.API.Request.DisassociateCrossAccountReplica(secretId: secretId, crossAccountReplicaARN: crossAccountReplicaARN)
+            AmazonSecretsManagerContracts.API.Request.DisassociateCrossAccountReplica(secretId: secretId, crossAccountReplicaArn: crossAccountReplicaArn)
         )
     }
 
@@ -224,7 +224,7 @@ extension Amazon.SecretsManager.Path {
     public func rotateSecret(
         secretId: String,
         clientRequestToken: String? = nil,
-        rotationLambdaARN: String? = nil,
+        rotationLambdaArn: String? = nil,
         rotationRules: Amazon.SecretsManager.RotationRules? = nil,
         externalSecretRotationMetadata: [Amazon.SecretsManager.ExternalSecretRotationMetadataItem]? = nil,
         externalSecretRotationRoleArn: String? = nil,
@@ -234,7 +234,7 @@ extension Amazon.SecretsManager.Path {
             AmazonSecretsManagerContracts.API.Request.RotateSecret(
                 secretId: secretId,
                 clientRequestToken: clientRequestToken,
-                rotationLambdaARN: rotationLambdaARN,
+                rotationLambdaArn: rotationLambdaArn,
                 rotationRules: rotationRules,
                 externalSecretRotationMetadata: externalSecretRotationMetadata,
                 externalSecretRotationRoleArn: externalSecretRotationRoleArn,
